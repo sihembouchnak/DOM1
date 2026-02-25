@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - DOM Project</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🛒 Mon Panier</h1>
+            <p class="subtitle">Gestion du panier d'achat</p>
+        </header>
+
+        <main>
+            <section class="cart-section">
+                <table class="cart-table">
+                    <thead>
+                        <tr>
+                            <th>Produit</th>
+                            <th>Prix</th>
+                            <th>Quantité</th>
+                            <th>Total</th>
+                            <th>Favoris</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cart-items">
+                        <!-- Les articles du panier seront ajoutés ici par JavaScript -->
+                    </tbody>
+                </table>
+            </section>
+
+            <section class="cart-summary">
+                <div class="summary-box">
+                    <h3>Résumé du panier</h3>
+                    <div class="summary-line">
+                        <span>Sous-total:</span>
+                        <span id="subtotal">0.00</span> €
+                    </div>
+                    <div class="summary-line">
+                        <span>TVA (20%):</span>
+                        <span id="tax">0.00</span> €
+                    </div>
+                    <div class="summary-line total">
+                        <span>Total:</span>
+                        <span id="total">0.00</span> €
+                    </div>
+                    <button class="checkout-btn">Valider le panier</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
